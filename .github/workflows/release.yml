@@ -54,7 +54,7 @@ jobs:
 
       - name: Create Release Pull Request or Publish
         id: changesets
-        uses: changesets/action@e0145edc7d9d8679003495b11f87bd8ef63c0cba
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a
         with:
           title: "Release v${{steps.prep_commit.outputs.NEW_VERSION}}"
           commit: "Release v${{steps.prep_commit.outputs.NEW_VERSION}}"
